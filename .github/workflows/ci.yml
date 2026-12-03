@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests (includes the "broken verifier turns CI red" tests)
+        run: python -m unittest discover -s tests -t . -v
+      - name: Eval gate (fake provider, no network, no API key)
+        run: python -m receipts eval --provider fake --gate --out reports
+      - name: Publish eval report
+        if: always()
+        run: cat reports/eval.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-report-py${{ matrix.python }}
+          path: reports/

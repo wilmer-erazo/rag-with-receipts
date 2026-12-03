@@ -1,0 +1,7 @@
+{
+  "citation_precision": 0.85,
+  "faithfulness": 1.0,
+  "abstention_accuracy": 0.9,
+  "answered_with_relevant_citation": 0.85,
+  "latency_p95_ms": 250
+}

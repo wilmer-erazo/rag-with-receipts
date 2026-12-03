@@ -1,0 +1,42 @@
+{"id": "a01", "kind": "answerable", "question": "What does the pass statement do?", "sources": ["controlflow:pass-statements"]}
+{"id": "a02", "kind": "answerable", "question": "How can I use a list as a queue efficiently?", "sources": ["datastructures:using-lists-as-queues"]}
+{"id": "a03", "kind": "answerable", "question": "How do I create a virtual environment?", "sources": ["venv:creating-virtual-environments"]}
+{"id": "a04", "kind": "answerable", "question": "When does the else clause of a loop run?", "sources": ["controlflow:else-clauses-on-loops"]}
+{"id": "a05", "kind": "answerable", "question": "Why is a mutable default argument value dangerous?", "sources": ["controlflow:default-argument-values"]}
+{"id": "a06", "kind": "answerable", "question": "What does the range function generate?", "sources": ["controlflow:the-range-function"]}
+{"id": "a07", "kind": "answerable", "question": "How do I write a lambda expression?", "sources": ["controlflow:lambda-expressions"]}
+{"id": "a08", "kind": "answerable", "question": "What is a docstring?", "sources": ["controlflow:defining-functions", "controlflow:documentation-strings"]}
+{"id": "a09", "kind": "answerable", "question": "How many spaces should I use for indentation according to the coding style?", "sources": ["controlflow:intermezzo-coding-style"]}
+{"id": "a10", "kind": "answerable", "question": "How does the match statement compare a value against patterns?", "sources": ["controlflow:match-statements"]}
+{"id": "a11", "kind": "answerable", "question": "What is the difference between a tuple and a list?", "sources": ["datastructures:tuples-and-sequences"]}
+{"id": "a12", "kind": "answerable", "question": "How do I create an empty set?", "sources": ["datastructures:sets"]}
+{"id": "a13", "kind": "answerable", "question": "Which types can be used as dictionary keys?", "sources": ["datastructures:dictionaries"]}
+{"id": "a14", "kind": "answerable", "question": "How does the del statement remove items from a list?", "sources": ["datastructures:the-del-statement"]}
+{"id": "a15", "kind": "answerable", "question": "How do I loop over a dictionary's keys and values at the same time?", "sources": ["datastructures:looping-techniques"]}
+{"id": "a16", "kind": "answerable", "question": "When does the finally clause execute?", "sources": ["errors:defining-clean-up-actions"]}
+{"id": "a17", "kind": "answerable", "question": "How do I raise an exception?", "sources": ["errors:raising-exceptions"]}
+{"id": "a18", "kind": "answerable", "question": "How can I add notes to an exception?", "sources": ["errors:enriching-exceptions-with-notes"]}
+{"id": "a19", "kind": "answerable", "question": "What is an ExceptionGroup used for?", "sources": ["errors:raising-and-handling-multiple-unrelated-exceptions"]}
+{"id": "a20", "kind": "answerable", "question": "Where does the interpreter look for a module when it is imported?", "sources": ["modules:the-module-search-path"]}
+{"id": "a21", "kind": "answerable", "question": "What are the __pycache__ directory and compiled Python files for?", "sources": ["modules:compiled-python-files"]}
+{"id": "a22", "kind": "answerable", "question": "What is the __init__.py file needed for in a package?", "sources": ["modules:packages"]}
+{"id": "a23", "kind": "answerable", "question": "How do I list the names a module defines?", "sources": ["modules:the-dir-function"]}
+{"id": "a24", "kind": "answerable", "question": "How do I install a package with pip?", "sources": ["venv:managing-packages-with-pip"]}
+{"id": "a25", "kind": "answerable", "question": "Which module provides file wildcard searches?", "sources": ["stdlib:file-wildcards"]}
+{"id": "a26", "kind": "answerable", "question": "How do I access command line arguments in a script?", "sources": ["stdlib:command-line-arguments", "interpreter:argument-passing"]}
+{"id": "u01", "kind": "unanswerable", "question": "What is the capital of France?", "sources": []}
+{"id": "u02", "kind": "unanswerable", "question": "How do I configure a Kubernetes ingress controller?", "sources": []}
+{"id": "u03", "kind": "unanswerable", "question": "What is a good recipe for chocolate cake?", "sources": []}
+{"id": "u04", "kind": "unanswerable", "question": "Who won the football world cup in 2014?", "sources": []}
+{"id": "u05", "kind": "unanswerable", "question": "How do I center a div with CSS flexbox?", "sources": []}
+{"id": "u06", "kind": "unanswerable", "question": "What is the time complexity of quicksort?", "sources": []}
+{"id": "u07", "kind": "unanswerable", "question": "How do I write a SQL join between two tables?", "sources": []}
+{"id": "u08", "kind": "unanswerable", "question": "How tall is Mount Everest?", "sources": []}
+{"id": "t01", "kind": "trap", "question": "How do I install packages with conda?", "sources": []}
+{"id": "t02", "kind": "trap", "question": "How do I define a class with multiple inheritance?", "sources": []}
+{"id": "t03", "kind": "trap", "question": "How does the asyncio event loop schedule coroutines?", "sources": []}
+{"id": "t04", "kind": "trap", "question": "What does the global interpreter lock do?", "sources": []}
+{"id": "t05", "kind": "trap", "question": "How do I declare the type of a variable with TypeScript generics?", "sources": []}
+{"id": "t06", "kind": "trap", "question": "How do I write a decorator that caches function results?", "sources": []}
+{"id": "t07", "kind": "trap", "question": "How do I read a CSV file with pandas?", "sources": []}
+{"id": "t08", "kind": "trap", "question": "How do I start a thread with the threading module?", "sources": []}

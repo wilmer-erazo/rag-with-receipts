@@ -1,0 +1,21 @@
+[project]
+name = "rag-with-receipts"
+version = "0.1.0"
+description = "A RAG that answers only with verifiable citations, abstains otherwise, and gates CI on its own eval."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=3"]
+
+[project.scripts]
+receipts = "receipts.__main__:cli"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["receipts"]
